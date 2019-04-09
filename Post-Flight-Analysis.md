@@ -5,7 +5,7 @@ Run_file.m contains sample plotting codes to demonstrate how to work with Matlab
 **GPS Data**
 
 |Variable|Description|
-|:---:|:---:|
+|:---:|:---|
 |time_s|Master time vector in seconds, spacing corresponds to 128Hz sample time|
 |GPS_valid|Index of valid GPS signals at the true 4 Hz spacing|
 |GPS_lat_deg|GPS latitude in degrees sampled at 4 Hz. To plot, use plot(sensors.GPS_lat_deg(sensors.GPS_valid)) or plot(sensors.GPS_lat_deg,'ro')|
@@ -28,8 +28,9 @@ Run_file.m contains sample plotting codes to demonstrate how to work with Matlab
 |GPS_**_interp|INTERPOLATED GPS data, upsampled to 128 Hz. Useful for plotting. Be careful, there be dragons in Assuming the interpolated data has similar accuracy to the true 4 Hz data|
 
 **Sensor data**
+
 |Variable|Description|
-|:---:|:---:|
+|:---:|:---|
 |gyro_rps|[x y z] Gyroscope data in the body frame, no bias removed, rad/s|
 |gyro_bias|[x y z] Gyroscope bias computed by onboard Kalman filter. May be corrupt if extreme maneuvers were performed (saturation limits)|
 |accel_mps2|[x y z] Acceleration data in the body frame, m/s^2|
@@ -40,7 +41,7 @@ Run_file.m contains sample plotting codes to demonstrate how to work with Matlab
 |temp_C|Temperature in C, NOT GOOD IF ABOVE 60 C, battery damage can occur|
 |p_alt_m|Computed pressure altitude in m using reference pressure listed above, no good if reference pressure is off (bad GPS readings)|
 |quaternion|Attitude quaternion [R V[3]]|
-|euler|[roll(x) pitch(y) yaw(z)] in rad. Right-handed coordinate system|
+|euler|[yaw(z) pitch(y) roll(x)] in radians|
 |vel_INS_mps|Inertial velocity in NED frame, [North East Down] m/s. Bad INS alignment can quickly distort these values, needs robust GPS lock|
 |pos_INS_mps|INS position in NED frame, expressed as displacement in m [North East Down], again, bad alignment, bad data.|
 |event_index|Index of marker button presses, useful for finding specific maneuvers|
