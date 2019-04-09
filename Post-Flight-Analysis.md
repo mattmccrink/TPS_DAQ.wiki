@@ -6,25 +6,25 @@ Run_file.m contains sample plotting codes to demonstrate how to work with Matlab
 
 |Variable|Description|
 |:---:|:---:|
-|time_s|            -> Master time vector in seconds, spacing corresponds to 128Hz sample time|
+|time_s|Master time vector in seconds, spacing corresponds to 128Hz sample time|
 
-GPS_valid         -> Index of valid GPS signals at the true 4 Hz spacing
+|GPS_valid|Index of valid GPS signals at the true 4 Hz spacing|
 
-GPS_lat_deg       -> GPS latitude in degrees sampled at 4 Hz. To plot, use plot(sensors.GPS_lat_deg(sensors.GPS_valid)) or plot(sensors.GPS_lat_deg,'ro')
+|GPS_lat_deg|GPS latitude in degrees sampled at 4 Hz. To plot, use plot(sensors.GPS_lat_deg(sensors.GPS_valid)) or plot(sensors.GPS_lat_deg,'ro')|
 
-GPS_lon_deg       -> GPS longitude, same caveats as GPS_lat_deg
+|GPS_lon_deg|GPS longitude, same caveats as GPS_lat_deg|
 
-GPS_h_msl_m       -> GPS height in meters MSL, same caveats as GPS_lat_deg
+|GPS_h_msl_m|GPS height in meters MSL, same caveats as GPS_lat_deg|
 
-GPS_v_mps         -> GPS ground speed in m/s, same caveats as GPS_lat_deg
+|GPS_v_mps|GPS ground speed in m/s, same caveats as GPS_lat_deg|
 
-GPS_head_deg      -> GPS heading REFERENCED FROM 0-360 deg (360=North), be careful! Same caveats as GPS_lat_deg
+|GPS_head_deg|GPS heading REFERENCED FROM 0-360 deg (360=North), be careful! Same caveats as GPS_lat_deg|
 
-GPS_satellites    -> GPS satellites visible, normally ~10-15, less in enclosed spaces. Minimum 4 for 3-D fix.
+|GPS_satellites|GPS satellites visible, normally ~10-15, less in enclosed spaces. Minimum 4 for 3-D fix.|
 
-GPS_fix_type      -> 1-time only, 2-2D, 3-3D, 4-3D+SBAS/WAAS
+|GPS_fix_type|1-time only, 2-2D, 3-3D, 4-3D+SBAS/WAAS|
 
-GPS_north_m       -> Calculated true North displacement from turn-on position in m, same caveats as GPS_lat_deg
+|GPS_north_m|Calculated true North displacement from turn-on position in m, same caveats as GPS_lat_deg|
 
 GPS_east_m        -> Calculated true East displacement from turn-on position in m, same caveats as GPS_lat_deg
 
