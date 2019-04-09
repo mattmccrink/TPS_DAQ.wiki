@@ -44,6 +44,7 @@ GPS_time_UTC      -> GPS UTC time in Matlab friendly format, datetime
 
 GPS_**_interp     -> INTERPOLATED GPS data, upsampled to 128 Hz. Useful for plotting. Be careful, there be dragons in Assuming the interpolated data has similar accuracy to the true 4 Hz data
 
+
 **Sensor data**
 
 gyro_rps          -> [x y z] Gyroscope data in the body frame, no bias removed, rad/s
