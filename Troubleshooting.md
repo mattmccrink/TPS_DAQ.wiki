@@ -5,8 +5,8 @@ In the event the red LED is on, or the data output from the device is not writte
 3)	Search the Windows device tree or Unix/Linux tty port listing for the recently attached com port
 4)	Open a connection using Putty/Realterm/etc with a baud rate of 115200, and implicit carriage returns turned on (only sending /n). Device should not be connected via WiFi!
  
-a.	Device should show disconnected, else WiFi chip is likely corrupted/broken
-b.	Time should show the year 2015 if any connection to the GPS chip exists. With a single satellite it should update to the current time (typically in less than 60 seconds with a clear view of the sky). If the time reads zero, the GPS chip has failed. If the time updates, but no further GPS lock is obtained, there may be jamming sources in action, or damage to the circuit board.
+Device should show disconnected, else WiFi chip is likely corrupted/broken
+Time should show the year 2015 if any connection to the GPS chip exists. With a single satellite it should update to the current time (typically in less than 60 seconds with a clear view of the sky). If the time reads zero, the GPS chip has failed. If the time updates, but no further GPS lock is obtained, there may be jamming sources in action, or damage to the circuit board.
 c.	IMU alive = 1, meaning the IMU chip has correctly authenticated. If it reads 99, then the chip has failed.
 d.	Master counter should begin incrementing within 30 seconds of power on, else the onboard code has become corrupted
 e.	Euler angles should be relatively consistent when device is motionless on the table, else, if the gyro values are greater than ~3-4, the EKF is having trouble. Power cycle the device and try again.
