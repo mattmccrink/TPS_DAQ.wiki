@@ -4,7 +4,9 @@ Run_file.m contains sample plotting codes to demonstrate how to work with Matlab
 
 **Data description:**
 
-time_s            -> Master time vector in seconds, spacing corresponds to 128Hz sample time
+|Variable|Description|
+|:---:|:---:|
+|time_s|            -> Master time vector in seconds, spacing corresponds to 128Hz sample time|
 
 GPS_valid         -> Index of valid GPS signals at the true 4 Hz spacing
 
